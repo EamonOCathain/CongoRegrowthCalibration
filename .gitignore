@@ -1,0 +1,6 @@
+# Only the documentation site is versioned here: data, model outputs, tests and scripts stay local.
+/*
+!/.gitignore
+!/mkdocs.yml
+!/docs/
+/site/

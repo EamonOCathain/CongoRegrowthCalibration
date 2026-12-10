@@ -1,0 +1,61 @@
+site_name: Congo regrowth calibration
+site_description: Calibrating ELM-FATES against the Yoko chronosequence with MOSS-Wave
+site_url: https://eamonocathain.github.io/CongoRegrowthCalibration/
+repo_url: https://github.com/EamonOCathain/CongoRegrowthCalibration
+docs_dir: docs
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.instant
+    - toc.follow
+    - content.code.copy
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: green
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: green
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.arithmatex:
+      generic: true
+  - tables
+  - toc:
+      permalink: true
+  - attr_list
+  - md_in_html
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js
+
+nav:
+  - Home: index.md
+  - Glossary: glossary.md
+  - Findings:
+      - 1. Data and channels: 01_data_and_channels.md
+      - 2. Observation error: 02_observation_error.md
+      - 3. Emulators: 03_emulators.md
+      - 4. History matching: 04_history_matching.md
+  - 5. MOSS-Wave changes: 05_moss_wave_changes.md
