@@ -57,6 +57,7 @@ yet run.
 
 - [x] Wave 1: 75.6% of the prior kept; limited by the emulators.
 - [ ] Decide how to refocus wave 2 given the weak wave-1 cut.
+- [ ] Make the implausibility threshold exact (chi-square), then redo the discrepancy choice ([plan](06_possible_next_steps.md#61-an-exact-threshold-for-the-implausibility-chi-square-instead-of-log-normal)).
 - [ ] Run ELM-FATES for the 200 parameter sets wave 1 proposes, then retrain the emulators (wave 2).
 - [ ] Re-estimate the discrepancy from the new best runs after each wave.
 - [ ] Look for parameters that barely matter and fix them.
@@ -72,3 +73,4 @@ yet run.
 | [3. Emulators](03_emulators.md) | why they are poor and everything tried |
 | [4. History matching](04_history_matching.md) | the real-data attempts, coexistence, wave 1 |
 | [5. MOSS-Wave changes](05_moss_wave_changes.md) | features built, merged or kept on branches |
+| [6. Possible next steps](06_possible_next_steps.md) | plans not yet carried out, e.g. an exact implausibility threshold |
