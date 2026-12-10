@@ -692,8 +692,10 @@ what was learnt.</p>
 <p>New to the terms? Start with the <a href="glossary/">glossary</a>.</p>
 <h2 id="current-status">Current status<a class="headerlink" href="#current-status" title="Permanent link">&para;</a></h2>
 <p><em>Last updated 10 December 2026.</em></p>
-<p><strong>Running:</strong> history-matching wave 1 on the real observations, with the agc fraction channels added
-(<a href="04_history_matching/#44-wave-1">section 4.4</a>). <em>Result pending.</em></p>
+<p><strong>Latest:</strong> history-matching wave 1 on the real observations, with the agc fraction channels added,
+kept <strong>75.6% of the prior</strong>: the emulators are too uncertain (R² about 0.5) to rule out much
+(<a href="04_history_matching/#44-wave-1">section 4.4</a>). 200 parameter sets for wave 2 are proposed but not
+yet run.</p>
 <p><strong>Decisions made:</strong></p>
 <table>
 <thead>
@@ -765,7 +767,8 @@ about 1%. <a href="02_observation_error/#21-should-the-sd-column-replace-the-het
 </div>
 <h2 id="next-steps">Next steps<a class="headerlink" href="#next-steps" title="Permanent link">&para;</a></h2>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Read the wave-1 result: share of the prior kept, emulator R², whether the best runs survive.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> Wave 1: 75.6% of the prior kept; limited by the emulators.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Decide how to refocus wave 2 given the weak wave-1 cut.</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Run ELM-FATES for the 200 parameter sets wave 1 proposes, then retrain the emulators (wave 2).</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Re-estimate the discrepancy from the new best runs after each wave.</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Look for parameters that barely matter and fix them.</li>
