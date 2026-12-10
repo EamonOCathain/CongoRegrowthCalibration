@@ -109,4 +109,35 @@ should sample. It can be tightened in later waves.
 | history matching | multivariate, estimated channel covariance, cut-off 3, emulator uncertainty included |
 | runs | the 932 LHS runs; proposes 200 parameter sets for wave 2 |
 
-**Result:** *pending (Slurm job 8811286).*
+**Result.** History matching kept **75.6% of the prior** (75,639 of 100,000 candidates). No
+parameter is narrowed on its own: every parameter's 90% range still spans 0.88–0.91 of its prior.
+MOSS-Wave proposed 200 parameter sets for wave 2
+(`wave_002/csvs/sample_parameters/parameters_to_run.csv`).
+
+| channel | emulator | R² |
+|---|---|---|
+| agc fraction pio | misfit | 0.52 |
+| agc fraction sb | misfit | 0.54 |
+| agc npld / pio / sb | misfit | 0.64 / 0.67 / 0.55 |
+| stems npld / pio / sb | misfit | 0.59 / 0.47 / 0.49 |
+| NPP canopy / fine root / stem growth | PCA | 0.82 / 0.84 / 0.90 |
+
+**Why so much survives.** Without emulators, the same settings keep only 11% of the 932 runs. The
+gap comes from the emulators, checked by applying the same rule to the runs' leave-one-out emulator
+predictions:
+
+| implausibility computed from | runs surviving |
+|---|---|
+| the runs' own misfits (no emulator) | 11–13% |
+| emulator mean, its uncertainty ignored | 21–26% |
+| emulator mean + its uncertainty (what history matching does) | 53–58% |
+
+1. **The emulator's uncertainty is as large as the signal.** For most channels its sd is 0.5–2 times
+   the spread $\sqrt{2/n}$ of the misfit itself, so the implausibility is divided by a much larger
+   number and few runs cross the cut-off.
+2. **The emulator smooths away the sharp edges.** Even its best guess, uncertainty ignored, keeps
+   twice as many runs as the truth, because the cliffs from competitive exclusion are rounded off.
+
+With emulators at R² about 0.5, this first wave cannot rule out much. That is honest behaviour (it
+does not cut good runs), but the 200 wave-2 runs would be spread over three quarters of the prior,
+so the emulators would improve only slowly.

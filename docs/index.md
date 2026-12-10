@@ -11,8 +11,10 @@ New to the terms? Start with the [glossary](glossary.md).
 
 *Last updated 10 December 2026.*
 
-**Running:** history-matching wave 1 on the real observations, with the agc fraction channels added
-([section 4.4](04_history_matching.md#44-wave-1)). *Result pending.*
+**Latest:** history-matching wave 1 on the real observations, with the agc fraction channels added,
+kept **75.6% of the prior**: the emulators are too uncertain (R² about 0.5) to rule out much
+([section 4.4](04_history_matching.md#44-wave-1)). 200 parameter sets for wave 2 are proposed but not
+yet run.
 
 **Decisions made:**
 
@@ -53,7 +55,8 @@ New to the terms? Start with the [glossary](glossary.md).
 
 ## Next steps
 
-- [ ] Read the wave-1 result: share of the prior kept, emulator R², whether the best runs survive.
+- [x] Wave 1: 75.6% of the prior kept; limited by the emulators.
+- [ ] Decide how to refocus wave 2 given the weak wave-1 cut.
 - [ ] Run ELM-FATES for the 200 parameter sets wave 1 proposes, then retrain the emulators (wave 2).
 - [ ] Re-estimate the discrepancy from the new best runs after each wave.
 - [ ] Look for parameters that barely matter and fix them.
